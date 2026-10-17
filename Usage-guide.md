@@ -1,4 +1,4 @@
-# Usage guide
+# How to use TwitchRaffleHelper
 
 Hello! This is a quick tutorial how to use the TwitchRaffleHelper tool.
 
