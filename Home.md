@@ -16,7 +16,7 @@ After pressing the "Authorize app with Twitch" button you'll be redirected to Tw
 
 -----
 
-Now you can see the full interface. We'll go through most common use case - setting keyword, opening raffle, waiting for participants, closing raffle, and finally opening the WheelOfNames page with participants already filled in.
+Now you can see the full interface. We'll go through most common use case - setting keyword, opening raffle, waiting for participants, closing raffle, and finally opening the *Wheel Of Names* page with participants already filled in.
 
 First - input your desired keyword in the "Keyword" input field.
 
@@ -42,7 +42,7 @@ Next - when you wish to close the raffle then click the "Close raffle" button.
 
 -----
 
-Finally - you have participants list available in list on the left. Now, you can go with two different paths - either click the "Copy participants to clipboard" and use it whatever you want, or click the other button: "Open Wheel Of Names site". We'll go with the latter option. Clicking it will open a new tab in your browser with the https://wheelofnames.com/ website open with all names from the list already present on a wheel. I'm pretty sure you know how to use the wheel site so I won't go into details.
+Finally - you have participants list available in list on the left. Now, you can go with two different paths - either click the "Copy participants to clipboard" and use it whatever you want, or click the other button: "Open Wheel Of Names site". We'll go with the latter option. Clicking it will open a new tab in your browser with the *Wheel Of Names* website open with all names from the list already present on a wheel. I'm pretty sure you know how to use the wheel site so I won't go into details.
 
 <img width="600" alt="7" src="https://github.com/user-attachments/assets/5a19cf22-ea10-4b36-9097-0c94bbbb9d8c" />
 
