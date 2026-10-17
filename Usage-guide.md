@@ -1,6 +1,6 @@
 # How to use TwitchRaffleHelper
 
-Hello! This is a quick tutorial how to use the TwitchRaffleHelper tool.
+Hello! This is a quick tutorial on how to use the TwitchRaffleHelper tool.
 
 First, go to the tool page: https://polprzewodnikowy.github.io/TwitchRaffleHelper/
 
